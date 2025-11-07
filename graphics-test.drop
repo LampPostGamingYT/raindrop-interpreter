@@ -1,0 +1,33 @@
+
+# Graphics API Test
+# This demonstrates the graphics capabilities
+
+# Create some variables
+var>x>400
+var>y>300
+var>size>50
+
+# Add a button that calls a function when clicked
+graphics.button>%x%>%y%>buttonYes>%size%>buttonClicked
+
+# Add a static sprite
+graphics.sprite>200>200>buttonBlank>30
+
+# Render text
+graphics.text>Hello, Raindrop!>400>100>24>#0000FF>center
+graphics.text>Click the green button!>400>150>16>#000000>center
+
+# Start rendering
+graphics.startrender
+
+# Wait a bit
+wait>1
+
+# Add more text
+graphics.text>Graphics API is working!>400>400>20>#FF0000>center
+
+# Function that gets called when button is clicked
+:buttonClicked
+graphics.text>Button was clicked!>400>450>18>#00AA00>center
+log>info>Button click detected!
+

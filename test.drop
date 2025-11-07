@@ -1,0 +1,17 @@
+# Simple test program
+var>x>5
+var>y>10
+math.add>%x%>%y%>sum
+log>info>5 + 10 = %sum%
+
+math.sub>%y%>%x%>diff
+log>info>10 - 5 = %diff%
+
+var>test>hello
+if>%test%=hello>myfunc
+log>error>This should not print
+
+:myfunc
+log>info>Condition was true!
+exit
+

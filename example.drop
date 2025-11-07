@@ -1,0 +1,46 @@
+# Example Raindrop Program
+# This demonstrates various features of the language
+
+# Create a variable
+var>name>Alice
+
+# Log a message
+log>info>Hello, %name%!
+
+# Math operations
+var>num1>10
+var>num2>5
+math.add>%num1%>%num2%>result
+log>info>The sum is %result%
+
+math.mul>%num1%>%num2%>product
+log>info>The product is %product%
+
+# Conditional logic
+var>reading>true
+if>%reading%=true>continue
+log>error>This should not be printed
+
+:continue
+log>info>Condition was true, continuing...
+
+# Function call (note: functions don't return, they jump)
+func>greet
+
+:greet
+log>info>Hello from greet function!
+log>info>Function execution continues here
+
+# Prompt example
+prompt>What is your favorite color?>color
+log>info>Your favorite color is %color%
+
+# Wait example
+log>info>Waiting 2 seconds...
+wait>2
+log>info>Done waiting!
+
+# Exit
+log>info>Program ending
+exit
+
